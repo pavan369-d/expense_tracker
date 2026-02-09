@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #212121;
+}
+
+.container {
+  width: 80%;
+  max-width: 1024px;
+  height: 100%;
+  /* border: 2px solid black; */
+  border-radius: 12px;
+  padding: 20px;
+  margin: 150px auto;
+  background-color: azure;
+
+  h1 {
+    text-align: center;
+    font-size: 48px;
+    margin: 20px 0;
+  }
+}
+
+#expense-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  dt,
+  dd {
+    font-size: 24px;
+    font-weight: 500;
+    margin: 5px 0px;
+  }
+
+  input {
+    padding: 20px 5px;
+    border-radius: 5px;
+    font-size: 18px;
+    border: 1px solid bisque;
+  }
+
+  #expense-btn {
+    margin-top: 20px;
+    padding: 10px 12px;
+    font-size: 24px;
+    border-radius: 4px;
+    border: none;
+    background-color: black;
+    color: white;
+  }
+}
+
+
+
+#expense-list {
+  ul {
+    padding: 10px 5px;
+  }
+
+  li {
+    list-style: none;
+    font-size: 18px;
+    font-weight: 300;
+    margin: 5px 0;
+  }
+}
+
+#expense-list,
+#total-amount {
+  margin-top: 40px;
+
+  h2 {
+    font-size: 36px;
+  }
+}
+
+#total-amount {
+  dl {
+    padding: 10px 5px;
+  }
+
+  dt,
+  dd {
+    margin: 5px 0;
+    font-size: 18px;
+  }
+}
+
+@media (width<768px) {
+  .container {
+    width: 90%;
+    margin: 50px auto;
+
+    h1 {
+      font-size: 38px;
+      font-weight: 900;
+    }
+  }
+
+  #expense-form {
+    dt,
+    dd {
+      font-size: 18px;
+    }
+
+    input {
+      font-size: 17px;
+    }
+
+    #expense-btn {
+      font-size: 18px;
+    }
+  }
+
+  #expense-list {
+    li {
+      font-size: 17px;
+
+      margin: 10px 0;
+    }
+  }
+
+  #expense-list,
+  #total-amount {
+    h2 {
+      font-size: 28px;
+    }
+  }
+
+  #total-amount {
+    dt,
+    dd {
+      margin: 5px 0;
+      font-size: 17px;
+    }
+  }
+}

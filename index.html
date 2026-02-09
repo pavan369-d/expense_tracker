@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width,initial-scale=1"/>
+    <meta name="description" content="A simple expense tracking webpage"/>
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+<script src="./scripts/script.js" defer>
+</script>
+
+<!-- here defer helps to load early and execute only after dom is  parsed -->
+</head>
+<body>
+    <section class="container">
+        <h1>Expense Tracker</h1>
+        <form id="expense-form">
+            <dl>
+                <dt>Description:</dt>
+                <dd><input type="text" id="description" name="description" placeholder="Description"/></dd>
+                <dt>Amount:</dt>
+                <dd><input type="text" id="amount" name="amount" placeholder="amount"/></dd>
+            </dl>
+            <button type="submit" id="expense-btn">Add Expense</button>
+        </form>
+        
+        <div id="expense-list">
+            <hr>
+            <h2>Expenses</h2>
+           
+        </div>
+        <div id="total-amount">
+            <h2>Amount</h2>
+            <dl>
+                <dt>Total Amount:</dt>
+                <dd id="total-amount-number">$1,50,0000</dd>
+            </dl>
+        </div>
+    </section>
+</body>
+</html>
